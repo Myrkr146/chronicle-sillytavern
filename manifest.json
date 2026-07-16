@@ -1,0 +1,11 @@
+{
+  "display_name": "Chronicle",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Myrkr146",
+  "version": "1.0.0",
+  "homePage": "https://github.com/Myrkr146/chronicle-sillytavern"
+}
